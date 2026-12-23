@@ -245,6 +245,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Document>ОказаниеУслуги</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

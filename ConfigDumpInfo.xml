@@ -1,8 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Configuration.Конфигурация" id="a989d271-58d1-4705-9510-517fe8b0ec56" configVersion="f7e4f564d9b3ff4d81c58c73a9b0395200000000"/>
+		<Metadata name="Configuration.Конфигурация" id="a989d271-58d1-4705-9510-517fe8b0ec56" configVersion="3e2d30cf4c57044eb151d91476321a8800000000"/>
 		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="adca1881-9511-483d-a217-ff1ca6d14339.6" configVersion="4b8bc1cd7220f448b851ca2eb253a9b200000000"/>
+		<Metadata name="Document.ОказаниеУслуги" id="ff8b8c49-fedf-4949-be97-a4acfb879929" configVersion="419b543cfa0275428432f9492872948200000000">
+			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры.Attribute.Количество" id="077387c6-c3a3-4170-b8fa-eaf6a44f5da8"/>
+			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры.Attribute.Наименование" id="4f2a0f87-9c99-41c9-9ca5-b795ee882b0b"/>
+			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры.Attribute.Цена" id="65834860-90db-4718-80e4-f36c0eea383d"/>
+			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры.Attribute.Сумма" id="d8c6b285-af13-4e87-870f-0815f178b252"/>
+			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры" id="ec24b3de-67e4-40fd-9f50-cf983e358a9a"/>
+		</Metadata>
+		<Metadata name="Document.ОказаниеУслуги.Form.ФормаДокумента" id="01b4f5d3-fe6e-4896-9381-e229966dfa8c" configVersion="f02550fd0d4f7149b5405ebfeb9515e800000000"/>
+		<Metadata name="Document.ОказаниеУслуги.Form.ФормаДокумента.Form" id="01b4f5d3-fe6e-4896-9381-e229966dfa8c.0" configVersion="9baae10306430641a4a5be91088145da00000000"/>
+		<Metadata name="Document.ОказаниеУслуги.ObjectModule" id="ff8b8c49-fedf-4949-be97-a4acfb879929.0" configVersion="b1e80b29565dd74b853987604fdd490800000000"/>
 		<Metadata name="Language.Русский" id="daaf088b-eb75-4511-9f11-8750331f780c" configVersion="67def2600e7e5d4dbd8bb4498054dca700000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
